@@ -8,7 +8,7 @@ from fastapi.middleware.cors import CORSMiddleware
 
 # Load API key from .env
 load_dotenv()
-GROQ_API_KEY = os.getenv("GROQ_API_KEY") # ensure you have GROQ_API_KEY in .env
+#GROQ_API_KEY = os.getenv("GROQ_API_KEY") 
 
 app = FastAPI(title="RAG + Groq LLM API")
 

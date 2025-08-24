@@ -1,0 +1,35 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.env
+*.venv/
+env/
+venv/
+.Python
+pip-log.txt
+pip-delete-this-directory.txt
+
+# VS Code
+.vscode/
+
+# Mac OS
+.DS_Store
+
+# Node / Frontend (if using npm or other build tools)
+node_modules/
+dist/
+build/
+
+# Logs
+*.log
+
+# Byte-compiled / temporary files
+*.sqlite3
+*.db
+*.swp
+*.swo
+
+# API keys
+*.key
